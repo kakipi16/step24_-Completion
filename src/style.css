@@ -1,0 +1,27 @@
+header {
+  background-color: #F9FAFB;
+  height: 84px;
+  line-height: 80px;
+}
+
+#map {
+  width: 100%;
+  height: 82vh;
+}
+
+footer {
+  background-color: #F9FAFB;
+  height: 85px;
+  line-height: 80px;
+  text-align: center;
+}
+
+small {
+  font: 16px;
+  color: #9CA3AF;
+}
+
+.marker_title {
+  width: 100px;
+  height: 50px;
+}
