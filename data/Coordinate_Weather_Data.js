@@ -1,5 +1,5 @@
-import { Fetch_Wether } from "../OpenWetherAPI/Weather_Data_Class";
-import { Irago, Akabane, HamanaLake, Omaezaki } from "../googlemapAPI/coordinate_data.js";;
+import { Fetch_Wether } from "../assets/OpenWetherAPI/Weather_Data_Class.js";
+import { Irago, Akabane, HamanaLake, Omaezaki } from "../data/Coordinate_data.js";
 
 export const Irago_fishing_Wether = new Fetch_Wether(
     Irago.lat,

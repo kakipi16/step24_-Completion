@@ -1,5 +1,5 @@
-import { Irago_fishing_Wether, Akabane_fishing_Wether, HamanaLake_fishing_Wether, Omaezaki_fishing_Wether } from "../OpenWetherAPI/Coordinate_Weather_Data";
-import { Irago, Akabane, HamanaLake, Omaezaki } from "../googlemapAPI/coordinate_data.js";
+import { Irago_fishing_Wether, Akabane_fishing_Wether, HamanaLake_fishing_Wether, Omaezaki_fishing_Wether } from "../../data/Coordinate_Weather_Data.js";
+import { Irago, Akabane, HamanaLake, Omaezaki } from "../../data/Coordinate_data.js";
 
 const apiKey = import.meta.env.VITE_GOOGLE_MAP_API_KEY;
 const mapId = import.meta.env.VITE_GOOGLE_MAP_ID;

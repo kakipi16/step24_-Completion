@@ -18,6 +18,3 @@ export class Fetch_Wether {
         }
     }
 }
-//todo
-//このexportでobjが帰ってしまう。
-//HTMLにしたい。
